@@ -1,0 +1,18 @@
+1. Integer Specifiers
+%d: Used for decimal integers (base 10).
+%o: Used for octal integers.
+%x: Used for hexadecimal integers (lowercase).
+%X: Used for hexadecimal integers (uppercase).
+%b: Used for boolean values (true or false).
+2. Floating-Point Specifiers
+%f: Used for decimal floating-point numbers (default representation).
+%e: Used for floating-point numbers in scientific notation (lowercase).
+%E: Used for floating-point numbers in scientific notation (uppercase).
+%g: Used for floating-point numbers, automatically choosing between %f or %e depending on the value.
+%G: Same as %g, but uses uppercase for scientific notation.
+3. String Specifiers
+%s: Used for strings. Converts the argument to a string if it’s not already.
+4. Character Specifiers
+%c: Used for a single character.
+5. Date and Time Specifiers
+%t: Used for date and time formatting (in combination with specific specifiers like tH, tM, tS, etc.).
